@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Pet Shop Penha | Banho e tosa</title>
+<meta name="claude:search" content="Página de vendas do Pet Shop Penha, com tabela de valores de banho, tosa e banho e tosa por porte do pet. O cliente escolhe serviço, dia e horário e envia o pedido de agendamento pelo WhatsApp. Tem links para WhatsApp, Instagram e avaliação no Google. Visual azul e amarelo com bolhas de banho, feito para o celular. Também chamada de página de agendamento de pet shop.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@400;700;800&display=swap">
+<style>
+:root{--bg:#EAF6FB;--card:#FFFFFF;--ink:#10222B;--muted:#4A6572;--line:#C9DEE8;--water:#0E6BA8;--water-ink:#FFFFFF;--hero:#0E6BA8;--sun:#FFC531;--sun-ink:#2A1E00;--wa:#1B8F4A;--wa-ink:#FFFFFF;--err:#B3261E;color-scheme:light dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#0B1A21;--card:#12262F;--ink:#EAF6FB;--muted:#9DB8C4;--line:#244250;--water:#5DB8F0;--water-ink:#06222F;--hero:#0B3F63;--wa:#34D27A;--wa-ink:#04210F;--err:#FF8A80}}
+:root[data-theme="dark"]{--bg:#0B1A21;--card:#12262F;--ink:#EAF6FB;--muted:#9DB8C4;--line:#244250;--water:#5DB8F0;--water-ink:#06222F;--hero:#0B3F63;--wa:#34D27A;--wa-ink:#04210F;--err:#FF8A80}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth;background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Nunito",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;font-size:1rem;line-height:1.5}
+h1,h2,.btn,.price{font-family:"Fredoka","Trebuchet MS",system-ui,sans-serif}
+.hero{background:radial-gradient(circle at 86% 18%,rgba(255,255,255,.22) 0 44px,transparent 45px),radial-gradient(circle at 68% 52%,rgba(255,255,255,.15) 0 20px,transparent 21px),radial-gradient(circle at 94% 66%,rgba(255,255,255,.18) 0 30px,transparent 31px),radial-gradient(circle at 76% 88%,rgba(255,255,255,.12) 0 11px,transparent 12px),var(--hero);color:#fff;padding:56px 20px 44px;border-radius:0 0 36px 36px}
+.in{max-width:600px;margin:0 auto}
+h1{font-size:clamp(2.6rem,12vw,3.6rem);line-height:1;margin:0 0 14px;font-weight:700}
+.hero p{font-size:1.15rem;margin:0 0 24px;max-width:26ch}
+section{padding:32px 20px 0}
+h2{font-size:1.6rem;line-height:1.15;margin:0 0 6px;font-weight:600}
+.sub{color:var(--muted);margin:0 0 16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px}
+table{width:100%;border-collapse:collapse}
+th,td{padding:12px 4px;text-align:center;border-bottom:1px solid var(--line)}
+tr:last-child td{border-bottom:0}
+th{font-weight:800;color:var(--muted);font-size:.9rem}
+th:first-child,td:first-child{text-align:left;font-weight:800;padding-left:0}
+.price{font-weight:600;font-size:1.05rem}
+.note{color:var(--muted);font-size:.9rem;margin:12px 0 0}
+label.f{display:block;font-weight:800;margin:16px 0 6px}
+label.f:first-child{margin-top:0}
+input[type=text],input[type=date]{width:100%;padding:13px;border:2px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font:inherit;font-size:16px;min-height:48px}
+input:focus-visible{outline:3px solid var(--sun);outline-offset:1px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.slots{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.chip{position:relative}
+.chip input{position:absolute;opacity:0;pointer-events:none}
+.chip span{display:block;min-height:46px;padding:11px 16px;border:2px solid var(--line);border-radius:12px;background:var(--card);font-weight:800;text-align:center;cursor:pointer}
+.slots .chip span{padding:11px 4px}
+.chip input:checked+span{background:var(--water);border-color:var(--water);color:var(--water-ink)}
+.chip input:focus-visible+span{outline:3px solid var(--sun);outline-offset:2px}
+.sum{margin:18px 0 12px;padding:12px;border:2px dashed var(--line);border-radius:12px;background:var(--bg);font-weight:800}
+.err{color:var(--err);font-weight:800;min-height:1.5em;margin:0 0 8px}
+.btn{display:block;padding:16px;border-radius:14px;font-weight:600;font-size:1.1rem;text-align:center;text-decoration:none;-webkit-tap-highlight-color:rgba(0,0,0,.1)}
+.btn:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.sun{background:var(--sun);color:var(--sun-ink)}
+.wa{background:var(--wa);color:var(--wa-ink)}
+.ghost{background:var(--card);color:var(--ink);border:2px solid var(--line)}
+.links{display:grid;gap:12px}
+footer{padding:32px 20px 40px;text-align:center;color:var(--muted);font-size:.9rem}
+</style>
+</head>
+<body>
+<header class="hero"><div class="in">
+<h1>Pet Shop Penha</h1>
+<p>Banho e tosa com carinho. Escolha o dia e o horário e traga seu pet.</p>
+<a class="btn sun" href="#agendar">Agendar horário</a>
+</div></header>
+
+<main class="in">
+<section id="valores">
+<h2>Valores de banho e tosa</h2>
+<p class="sub">O preço depende do porte do seu pet.</p>
+<div class="card">
+<table><thead><tr><th>Serviço</th><th>Pequeno</th><th>Médio</th><th>Grande</th></tr></thead><tbody id="tabela"></tbody></table>
+<p class="note">Pequeno: até 10 kg. Médio: de 10 a 25 kg. Grande: acima de 25 kg.</p>
+</div>
+</section>
+
+<section id="agendar">
+<h2>Agende o horário do seu pet</h2>
+<p class="sub">Preencha, toque em enviar e a gente confirma pelo WhatsApp.</p>
+<div class="card">
+<label class="f" for="pet">Nome do pet</label>
+<input type="text" id="pet" autocomplete="off">
+<label class="f" for="tutor">Seu nome</label>
+<input type="text" id="tutor" autocomplete="name">
+<label class="f">Serviço</label>
+<div class="chips" id="svc"></div>
+<label class="f">Porte</label>
+<div class="chips" id="porte"></div>
+<label class="f" for="dia">Dia</label>
+<input type="date" id="dia">
+<label class="f">Horário</label>
+<div class="slots" id="hora"></div>
+<div class="sum" id="resumo" aria-live="polite"></div>
+<p class="err" id="erro" aria-live="polite"></p>
+<a class="btn wa" id="enviar" href="#" target="_blank" rel="noopener">Enviar pedido pelo WhatsApp</a>
+<p class="note">É um pedido de horário. O Pet Shop Penha confirma com você pelo WhatsApp.</p>
+</div>
+</section>
+
+<section id="contato">
+<h2>Fale com a gente</h2>
+<p class="sub">Tire dúvidas, veja as novidades e conte como foi.</p>
+<div class="links">
+<a class="btn wa" id="l-wa" href="#" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+<a class="btn ghost" id="l-ig" href="#" target="_blank" rel="noopener">Instagram</a>
+<a class="btn ghost" id="l-g" href="#" target="_blank" rel="noopener">★ Avaliar no Google</a>
+</div>
+</section>
+</main>
+<footer>Pet Shop Penha</footer>
+
+<script>
+const CONFIG={whatsapp:"5521994262042",instagram:"SEU_INSTAGRAM",google:"https://search.google.com/local/writereview?placeid=SEU_PLACE_ID"};
+const SERV={banho:"Banho",tosa:"Tosa",completo:"Banho e tosa"};
+const PORTES=["Pequeno","Médio","Grande"];
+const PRICES={banho:[50,70,90],tosa:[60,80,100],completo:[90,120,150]};
+const HORAS=["09:00","10:00","11:00","12:00","13:00","14:00","15:00","16:00","17:00"];
+const $=s=>document.querySelector(s);
+const val=n=>{const e=document.querySelector('input[name="'+n+'"]:checked');return e?e.value:""};
+const brl=n=>"R$ "+n.toLocaleString("pt-BR");
+const chip=(n,v,t)=>'<label class="chip"><input type="radio" name="'+n+'" value="'+v+'"><span>'+t+'</span></label>';
+const wa=t=>"https://wa.me/"+CONFIG.whatsapp+(t?"?text="+encodeURIComponent(t):"");
+
+$("#tabela").innerHTML=Object.keys(SERV).map(k=>"<tr><td>"+SERV[k]+"</td>"+PRICES[k].map(p=>'<td class="price">'+brl(p)+"</td>").join("")+"</tr>").join("");
+$("#svc").innerHTML=Object.keys(SERV).map(k=>chip("svc",k,SERV[k])).join("");
+$("#porte").innerHTML=PORTES.map((t,i)=>chip("porte",i,t)).join("");
+$("#hora").innerHTML=HORAS.map(h=>chip("hora",h,h)).join("");
+
+$("#l-wa").href=wa("Olá! Vim pela página do Pet Shop Penha.");
+$("#l-ig").href="https://instagram.com/"+CONFIG.instagram;
+$("#l-ig").textContent="Instagram @"+CONFIG.instagram;
+$("#l-g").href=CONFIG.google;
+
+const hoje=new Date();hoje.setMinutes(hoje.getMinutes()-hoje.getTimezoneOffset());
+$("#dia").min=hoje.toISOString().slice(0,10);
+
+function falta(){
+  if(!$("#pet").value.trim())return "Informe o nome do pet.";
+  if(!$("#tutor").value.trim())return "Informe o seu nome.";
+  if(!val("svc"))return "Escolha o serviço.";
+  if(val("porte")==="")return "Escolha o porte.";
+  if(!$("#dia").value)return "Escolha o dia.";
+  if(!val("hora"))return "Escolha o horário.";
+  return "";
+}
+function update(){
+  const s=val("svc"),p=val("porte");
+  $("#resumo").textContent=(s&&p!=="")?SERV[s]+" · porte "+PORTES[p].toLowerCase()+" · "+brl(PRICES[s][p]):"Escolha o serviço e o porte para ver o valor.";
+  if(falta())return;
+  const [y,m,d]=$("#dia").value.split("-").map(Number);
+  const dia=new Date(y,m-1,d).toLocaleDateString("pt-BR",{weekday:"long",day:"2-digit",month:"2-digit"});
+  const msg=["Olá, Pet Shop Penha! Gostaria de agendar:","Pet: "+$("#pet").value.trim(),"Tutor: "+$("#tutor").value.trim(),"Serviço: "+SERV[s]+" (porte "+PORTES[p].toLowerCase()+")","Dia: "+dia+", às "+val("hora"),"Valor: "+brl(PRICES[s][p]),"Podem confirmar?"].join("\n");
+  $("#enviar").href=wa(msg);
+}
+document.addEventListener("input",update);
+document.addEventListener("change",update);
+$("#enviar").addEventListener("click",e=>{
+  const f=falta();
+  if(f){e.preventDefault();$("#erro").textContent=f}else{$("#erro").textContent=""}
+});
+update();
+</script>
+</body>
+</html>
